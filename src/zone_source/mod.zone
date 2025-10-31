@@ -1,0 +1,49 @@
+xanim,ai_zombie_slipslide_collapse
+xanim,ai_zombie_walk_slipslide
+xanim,ai_zombie_walk_slipslide_a
+xanim,ai_zombie_run_slipslide
+xanim,ai_zombie_run_slipslide_a
+xanim,ai_zombie_sprint_slipslide
+xanim,ai_zombie_sprint_slipslide_a
+xanim,ai_zombie_stand_slipslide_recover
+xanim,ai_zombie_crawl_slipslide_slow
+xanim,ai_zombie_crawl_slipslide_fast
+xanim,ai_zombie_crawl_slipslide_recover
+
+rawfile,animtrees/zm_tomb_basic.atr
+rawfile,animstatedefs/zm_tomb_basic.asd
+rawfile,animtrees/zm_nuked_basic.atr
+rawfile,animstatedefs/zm_nuked_basic.asd
+rawfile,animtrees/zm_prison_basic.atr
+rawfile,animstatedefs/zm_prison_basic.asd
+rawfile,animtrees/zm_transit_basic.atr
+rawfile,animstatedefs/zm_transit_basic.asd
+rawfile,animtrees/zm_buried_basic.atr
+rawfile,animstatedefs/zm_buried_basic.asd
+
+script,scripts/zm/slipgun.csc
+script,scripts/zm/slipgun.gsc
+script,scripts/zm/zm_tomb/slipgun.gsc     // noignore
+script,scripts/zm/zm_nuked/slipgun.gsc    // noignore
+script,scripts/zm/zm_buried/slipgun.gsc   // noignore
+script,scripts/zm/zm_prison/slipgun.gsc   // noignore
+script,scripts/zm/zm_transit/slipgun.gsc  // noignore
+script,maps/mp/zombies/_zm_weap_slipgun.gsc
+script,clientscripts/mp/zombies/_zm_weap_slipgun.csc
+
+fx,maps/zombie/fx_zmb_goo_splat
+fx,weapon/liquifier/fx_liquifier_goo_explo
+fx,weapon/liquifier/fx_liquifier_goo_sizzle
+fx,weapon/liquifier/fx_liquifier_clip_eject
+fx,weapon/liquifier/fx_liquifier_reload_steam
+
+weapon,slipgun_zm
+weapon,slip_bolt_zm
+weapon,slipgun_upgraded_zm
+weapon,slip_bolt_upgraded_zm
+
+xmodel,t5_weapon_crossbow_bolt
+
+soundbank,sliquifier.all
+
+file: maps/mp/*.d3dbsp maps/mp/

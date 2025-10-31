@@ -1,0 +1,9 @@
+{
+    "name": "Sliquifier",
+    "author": "^2TheCursedNoob^7",
+    "version": "^31.0.0^7",
+    "description": "^5https://github.com/Gustavo10Destroyer/sliquifier-t6zm^7",
+    "fastfiles": [
+        "$GAME_HOME\\zone\\all\\zm_highrise.ff"
+    ]
+}
